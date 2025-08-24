@@ -23,4 +23,4 @@ It showcases advanced AI reasoning combined with practical **presentation genera
 ---
 
 ## 🚀 Live Demo
-👉 [Try the Live Application](#https://deckify-ppt-generator.vercel.app/)
+👉 [Try the Live Application](https://deckify-ppt-generator.vercel.app/)
