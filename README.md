@@ -19,3 +19,8 @@ It showcases advanced AI reasoning combined with practical **presentation genera
 - **Core Libraries**:  
   - [`python-pptx`](https://python-pptx.readthedocs.io/) – Presentation manipulation  
   - [`requests`](https://docs.python-requests.org/) – Secure API calls  
+
+---
+
+## 🚀 Live Demo
+👉 [Try the Live Application](#https://deckify-ppt-generator.vercel.app/)
